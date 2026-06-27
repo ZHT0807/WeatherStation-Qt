@@ -1,0 +1,23 @@
+# Build outputs
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+*.exe
+*.dll
+*.lib
+*.a
+*.o
+*.obj
+
+# Runtime data
+weather_data.txt
+data_validation.log
+
+# Local IDE and tool state
+.vs/
+*.user
+CMakeUserPresets.json
+.agents/
+.codex/

@@ -1,0 +1,8 @@
+{
+  "cmake.cmakePath": "C:/Qt/Tools/CMake_64/bin/cmake.exe",
+  "cmake.generator": "Ninja",
+  "cmake.useCMakePresets": "always",
+  "terminal.integrated.env.windows": {
+    "PATH": "C:\\Qt\\6.11.1\\mingw_64\\bin;C:\\Qt\\Tools\\mingw1310_64\\bin;C:\\Qt\\Tools\\CMake_64\\bin;C:\\Qt\\Tools\\Ninja;${env:PATH}"
+  }
+}
